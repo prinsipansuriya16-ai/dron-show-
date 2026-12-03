@@ -23,7 +23,7 @@ const SHAPE_CHOICES: { id: ShapeChoice; label: string; icon: string }[] = [
 ];
 
 const MODES: { id: ArtMode; label: string; hint: string }[] = [
-  { id: "fill", label: "Fill", hint: "Full portrait with soft shading" },
+  { id: "fill", label: "Pixel Photo", hint: "Clear full-detail image in glowing drone pixels" },
   { id: "line", label: "Line-art", hint: "Only outlines of hair, face and shoulders" },
 ];
 

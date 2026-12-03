@@ -111,7 +111,7 @@ export default function ShowCanvas({ items, heading, options, onExit }: Props) {
     const stream = canvas.captureStream(30);
     const rec = new MediaRecorder(
       stream,
-      mime ? { mimeType: mime, videoBitsPerSecond: 8_000_000 } : undefined
+      mime ? { mimeType: mime, videoBitsPerSecond: 12_000_000 } : undefined
     );
     const chunks: BlobPart[] = [];
     rec.ondataavailable = (e) => {

@@ -84,7 +84,7 @@ body {
 .thumb {
   width: 84px;
   height: 112px;
-  object-fit: cover;
+  object-fit: contain;
   border-radius: 10px;
   flex-shrink: 0;
   background: #000;

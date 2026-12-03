@@ -12,9 +12,23 @@ export type Theme = {
   headTop: string;
   headBottom: string;
   rainbow?: boolean; // every drone gets its own moving colour
+  original?: boolean; // preserve exact pixel RGB from uploaded photo
 };
 
 export const THEMES: Theme[] = [
+  {
+    id: "original",
+    label: "True Color",
+    swatch: "linear-gradient(135deg,#ff5f6d,#ffc371,#47cacc,#5b86e5)",
+    photo: [255, 255, 255],
+    text: [255, 224, 140],
+    hues: null,
+    sky: { mid: "#05030c", low: "#150b2a", horizon: "#2e164c" },
+    glow: "rgba(255,140,210,0.95)",
+    headTop: "#ffffff",
+    headBottom: "#ffd4ed",
+    original: true,
+  },
   {
     id: "peach",
     label: "Peach",
